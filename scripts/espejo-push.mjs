@@ -10,7 +10,7 @@ import Database from 'better-sqlite3';
 //
 // Uso:  npm run db:espejo-push -- --confirmar
 
-const HOST = process.env.ESPEJO_SSH || 'root@165.22.53.200';
+const HOST = process.env.ESPEJO_SSH || 'root@129.212.154.247';
 // Ruta relativa al home del usuario remoto (root → /root/code/pulso-servicio). Sirve igual
 // para `cd` en ssh como para el destino de scp, sin depender de expandir `~`.
 const DIR = 'code/pulso-servicio';
